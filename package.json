@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@ice.ts/canisters": "^0.1.0",
+    "@ice.ts/runner": "^0.1.0",
+    "typescript": "^5.9.3"
+  }
+}
